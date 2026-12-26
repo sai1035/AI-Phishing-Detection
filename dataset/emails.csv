@@ -1,0 +1,39 @@
+text,label
+"Urgent! Your bank account is suspended. Verify your password immediately.",phishing
+"Congratulations! You won a free prize. Click here to claim now.",phishing
+"Your account will be blocked. Confirm your banking details immediately.",phishing
+"Update your payment information immediately to avoid account suspension.",phishing
+"Your package is waiting. Pay the delivery fee using this link.",phishing
+"Security alert! Login now to prevent unauthorized account access.",phishing
+"Claim your free gift card before the offer expires.",phishing
+"Your mailbox is full. Enter your password to increase storage.",phishing
+"Please find the meeting agenda attached for tomorrow's discussion.",legitimate
+"Your monthly electricity bill is now available in your account.",legitimate
+"Thank you for attending today's project meeting.",legitimate
+"Your order has been shipped and will arrive tomorrow.",legitimate
+"Please review the attached assignment before Friday.",legitimate
+"Your appointment is confirmed for Monday at 10 AM.",legitimate
+"The team meeting has been moved to Wednesday afternoon.",legitimate
+"Your monthly account statement is ready to view.",legitimate
+"Please submit your project report by the end of the week.",legitimate
+"Thank you for your recent purchase. Your receipt is attached.",legitimate
+"Your account has been temporarily locked. Verify your identity using this link.",phishing
+"Unusual activity detected. Enter your password immediately to secure your account.",phishing
+"Your subscription will expire today. Update your payment details now.",phishing
+"You have received a confidential payment. Open the link to claim your funds.",phishing
+"Your bank card is blocked. Confirm your PIN to restore access.",phishing
+"Congratulations! You have been selected for a cash reward. Claim it now.",phishing
+"Your email account will be deleted unless you verify your login details.",phishing
+"Action required: Your tax refund is waiting. Submit your banking information.",phishing
+"Your cloud storage is full. Sign in immediately to prevent data loss.",phishing
+"Final warning: Pay the outstanding fee using the link below.",phishing
+"Good morning. The project meeting is scheduled for Thursday at 11 AM.",legitimate
+"Attached is the updated project presentation for your review.",legitimate
+"Your electricity payment was received successfully. Thank you.",legitimate
+"The university examination timetable has been published.",legitimate
+"Please let me know if you are available for a discussion tomorrow.",legitimate
+"Your order confirmation is available in your customer account.",legitimate
+"The weekly team report is ready for review.",legitimate
+"Thank you for registering for the cybersecurity workshop.",legitimate
+"Your appointment reminder is scheduled for next Tuesday.",legitimate
+"Please find the requested documents attached to this email.",legitimate
